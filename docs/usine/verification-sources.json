@@ -1,5 +1,5 @@
 {
-  "verifie_le": "2026-11-26 14:39 UTC",
+  "verifie_le": "2026-11-29 13:55 UTC",
   "constats": [
     {
       "projet": "jours-feries",
@@ -44,10 +44,10 @@
       "note": "flux instantane, adresse moderne",
       "code": 200,
       "type": "application/json; charset=utf-8",
-      "octets": 13952,
-      "forme": "objet a 2 cles: {total_count, results}",
-      "verdict": "vert",
-      "detail": ""
+      "octets": 2669,
+      "forme": "",
+      "verdict": "format",
+      "detail": "JSON illisible (Expecting value: line 1 column 1 (char 0)). Debut recu: '\\x1f�\\x08\\x00\\x00\\x00\\x00\\x00\\x04\\x03��o��\\x11������\\x0e�t˗H�_,;�4��\\x0el]?\\\\\\x1c\\x18��qx�H\\x1dE M����\\x07�K�����&\\x10`iwg�5���p�e��y\\x10�/�\"�G3�{\\x16=!��m�8�@��/�(���A�\\x0fuq�G'"
     },
     {
       "projet": "carburants",
@@ -56,7 +56,7 @@
       "note": "ancienne adresse, archive zip — a tester car citee de memoire",
       "code": 200,
       "type": "application/zip",
-      "octets": 993568,
+      "octets": 992208,
       "forme": "binaire, 4 premiers octets b'PK\\x03\\x04'",
       "verdict": "vert",
       "detail": ""
