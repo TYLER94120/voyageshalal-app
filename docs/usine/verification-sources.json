@@ -1,5 +1,5 @@
 {
-  "verifie_le": "2026-12-06 14:08 UTC",
+  "verifie_le": "2026-12-07 16:35 UTC",
   "constats": [
     {
       "projet": "jours-feries",
@@ -44,10 +44,10 @@
       "note": "flux instantane, adresse moderne",
       "code": 200,
       "type": "application/json; charset=utf-8",
-      "octets": 3095,
-      "forme": "",
-      "verdict": "format",
-      "detail": "JSON illisible (Expecting value: line 1 column 1 (char 0)). Debut recu: '\\x1f�\\x08\\x00\\x00\\x00\\x00\\x00\\x04\\x03�[mo�8\\x12�+���\\x1e.��Ֆ|_���\\x1e\\x16�n�\\x06�a�\"Pl5��m�d+���\\x7f�gH\\x0e%J�#�w\\x1f\\x16\\x08`{ș�ː��p�u�/���zQT��h�$q\\x10�8�2�U��\\x0e�\\x0f_G�\\x12�A�E��\\x06h'"
+      "octets": 14537,
+      "forme": "objet a 2 cles: {total_count, results}",
+      "verdict": "vert",
+      "detail": ""
     },
     {
       "projet": "carburants",
@@ -56,7 +56,7 @@
       "note": "ancienne adresse, archive zip — a tester car citee de memoire",
       "code": 200,
       "type": "application/zip",
-      "octets": 995108,
+      "octets": 994150,
       "forme": "binaire, 4 premiers octets b'PK\\x03\\x04'",
       "verdict": "vert",
       "detail": ""
