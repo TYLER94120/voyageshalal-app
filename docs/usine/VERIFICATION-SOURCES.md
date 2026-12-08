@@ -1,6 +1,6 @@
 # Verification des sources de l'usine
 
-**Dernier changement constate le 2026-12-07 16:35 UTC**, par un robot GitHub.
+**Dernier changement constate le 2026-12-08 16:09 UTC**, par un robot GitHub.
 
 Le controle tourne **tous les jours a 5 h**. Ce fichier n'est reecrit
 que si quelque chose a bouge : la date ci-dessus est donc celle du
@@ -16,7 +16,7 @@ sur un projet dont aucune source n'est verte.
 | Projet | Jouable | Sources vertes |
 |---|---|---|
 | `jours-feries` | ✅ oui | 3 / 3 |
-| `carburants` | ✅ oui | 2 / 2 |
+| `carburants` | ✅ oui | 1 / 2 |
 | `fin-de-support` | ✅ oui | 2 / 2 |
 
 ## Le detail, source par source
@@ -46,18 +46,18 @@ sur un projet dont aucune source n'est verte.
 
 ### carburants
 
-✅ **repond, et le format est celui attendu**
+⚠️ **repond, mais PAS dans le format attendu**
 
 - adresse : `https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/prix-des-carburants-en-france-flux-instantane-v2/records?limit=5`
 - a quoi elle sert : flux instantane, adresse moderne
-- reponse : code 200, 14537 octets, type `application/json; charset=utf-8`
-- forme recue : `objet a 2 cles: {total_count, results}`
+- reponse : code 200, 2988 octets, type `application/json; charset=utf-8`
+- ce qui cloche : JSON illisible (Expecting value: line 1 column 1 (char 0)). Debut recu: "\x1f�\x08\x00\x00\x00\x00\x00\x04\x03�[[o�8\x16�+�_f\x16\x1bk��%y_�4�\x0e\x16i'h�y��\x08\x14[I5�-�,\x05�\x16���;�H�.��Ļy� \x18�$υ�!�w\x0eO�O���қEV����\x08\x03gvdL�x[��\x16\r��O�%>mϲ<�,t�"
 
 ✅ **repond, et le format est celui attendu**
 
 - adresse : `https://donnees.roulez-eco.fr/opendata/instantane`
 - a quoi elle sert : ancienne adresse, archive zip — a tester car citee de memoire
-- reponse : code 200, 994150 octets, type `application/zip`
+- reponse : code 200, 995093 octets, type `application/zip`
 - forme recue : `binaire, 4 premiers octets b'PK\x03\x04'`
 
 ### fin-de-support
