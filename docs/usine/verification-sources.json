@@ -1,5 +1,5 @@
 {
-  "verifie_le": "2026-12-08 16:09 UTC",
+  "verifie_le": "2026-12-09 18:38 UTC",
   "constats": [
     {
       "projet": "jours-feries",
@@ -44,10 +44,10 @@
       "note": "flux instantane, adresse moderne",
       "code": 200,
       "type": "application/json; charset=utf-8",
-      "octets": 2988,
+      "octets": 2843,
       "forme": "",
       "verdict": "format",
-      "detail": "JSON illisible (Expecting value: line 1 column 1 (char 0)). Debut recu: \"\\x1f�\\x08\\x00\\x00\\x00\\x00\\x00\\x04\\x03�[[o�8\\x16�+�_f\\x16\\x1bk��%y_�4�\\x0e\\x16i'h�y��\\x08\\x14[I5�-�,\\x05�\\x16���;�H�.��Ļy� \\x18�$υ�!�w\\x0eO�O���қEV����\\x08\\x03gvdL�x[��\\x16\\r��O�%>mϲ<�,t�\""
+      "detail": "JSON illisible (Expecting value: line 1 column 1 (char 0)). Debut recu: '\\x1f�\\x08\\x00\\x00\\x00\\x00\\x00\\x04\\x03��oۺ\\x11��\\x15���\\r�<}�%�$m_��m��۰5A�،�\\x07G�%c�E��ݑ<I��DN�-\\x03Z\\x04HL��#y�}x�~\\x1d�y�ln�y����\\x15G~pb� ��6�\\x0e >}\\x1d�+�\\x1d�\\x0e���n�'"
     },
     {
       "projet": "carburants",
@@ -56,7 +56,7 @@
       "note": "ancienne adresse, archive zip — a tester car citee de memoire",
       "code": 200,
       "type": "application/zip",
-      "octets": 995093,
+      "octets": 996208,
       "forme": "binaire, 4 premiers octets b'PK\\x03\\x04'",
       "verdict": "vert",
       "detail": ""
