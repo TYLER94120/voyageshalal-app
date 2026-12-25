@@ -1,61 +1,32 @@
 {
-  "ronde_du": "2026-11-25 15:56 UTC",
-  "pages_vues": 19,
+  "ronde_du": "2026-12-25 17:19 UTC",
+  "pages_vues": 176,
   "pages_par_site": [
     {
       "site": "islampasapas.fr",
-      "pages": 0,
-      "defauts": 1
+      "pages": 41,
+      "defauts": 0
     },
     {
       "site": "voyageshalal.fr",
-      "pages": 0,
-      "defauts": 1
+      "pages": 41,
+      "defauts": 0
     },
     {
       "site": "gohalaltravel.com",
-      "pages": 0,
-      "defauts": 1
+      "pages": 41,
+      "defauts": 0
     },
     {
       "site": "halalgpt.fr",
-      "pages": 0,
-      "defauts": 1
+      "pages": 41,
+      "defauts": 0
     },
     {
       "site": "halalcheck.fr",
-      "pages": 19,
+      "pages": 12,
       "defauts": 0
     }
   ],
-  "defauts": [
-    {
-      "niveau": "grave",
-      "site": "islampasapas.fr",
-      "url": "https://www.islampasapas.fr/",
-      "quoi": "le site entier ne repond pas",
-      "detail": "code 402 — confirme au second controle"
-    },
-    {
-      "niveau": "grave",
-      "site": "voyageshalal.fr",
-      "url": "https://voyageshalal.fr/",
-      "quoi": "le site entier ne repond pas",
-      "detail": "code 402 — confirme au second controle"
-    },
-    {
-      "niveau": "grave",
-      "site": "gohalaltravel.com",
-      "url": "https://gohalaltravel.com/",
-      "quoi": "le site entier ne repond pas",
-      "detail": "code 402 — confirme au second controle"
-    },
-    {
-      "niveau": "grave",
-      "site": "halalgpt.fr",
-      "url": "https://halalgpt.fr/",
-      "quoi": "le site entier ne repond pas",
-      "detail": "code 402 — confirme au second controle"
-    }
-  ]
+  "defauts": []
 }

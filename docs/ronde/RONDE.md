@@ -1,8 +1,8 @@
 # La ronde des sites
 
-**Dernier changement constate le 2026-11-25 15:56 UTC.**
+**Dernier changement constate le 2026-12-25 17:19 UTC.**
 
-⚠️ **Cette ronde a regarde 19 pages sur 10 — environ 190 %.**
+⚠️ **Cette ronde a regarde 176 pages sur 2058 — environ 9 %.**
 
 Les chiffres ci-dessous decrivent CETTE TRANCHE, pas le site entier. Un
 jour a 1 defaut et le lendemain a 28 ne veut pas dire que 27 choses ont
@@ -16,7 +16,7 @@ que rien de nouveau n'est casse, pas que le robot dort.
 
 | Niveau | Combien | Ce que ca veut dire |
 |---|---|---|
-| 🔴 grave | **4** | le visiteur ne recoit pas la page |
+| 🔴 grave | **0** | le visiteur ne recoit pas la page |
 | 🟠 defaut | 0 | il la recoit, mais elle le dessert |
 | 🟡 a surveiller | 0 | pas urgent, a ne pas laisser grossir |
 
@@ -27,30 +27,12 @@ Sans elle, « absent de la liste » et « jamais ouvert » se lisaient pareil.
 
 | Site | Pages vues | Tous niveaux |
 |---|---|---|
-| islampasapas.fr | 0 | 1 |
-| voyageshalal.fr | 0 | 1 |
-| gohalaltravel.com | 0 | 1 |
-| halalgpt.fr | 0 | 1 |
-| halalcheck.fr | 19 | 0 |
+| islampasapas.fr | 41 | 0 |
+| voyageshalal.fr | 41 | 0 |
+| gohalaltravel.com | 41 | 0 |
+| halalgpt.fr | 41 | 0 |
+| halalcheck.fr | 12 | 0 |
 
-## 🔴 grave — 4
+## Rien a signaler
 
-### islampasapas.fr (1)
-
-- **le site entier ne repond pas** — code 402 — confirme au second controle  
-  `https://www.islampasapas.fr/`
-
-### voyageshalal.fr (1)
-
-- **le site entier ne repond pas** — code 402 — confirme au second controle  
-  `https://voyageshalal.fr/`
-
-### gohalaltravel.com (1)
-
-- **le site entier ne repond pas** — code 402 — confirme au second controle  
-  `https://gohalaltravel.com/`
-
-### halalgpt.fr (1)
-
-- **le site entier ne repond pas** — code 402 — confirme au second controle  
-  `https://halalgpt.fr/`
+5 site(s) sur 5 ont rendu des pages, et celles-ci sont correctes.
