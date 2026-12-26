@@ -1,6 +1,6 @@
 # Les liens qui ne menent nulle part
 
-Releve du **2026-12-26 14:55 UTC** · 993 liens controles.
+Releve du **2026-12-26 20:08 UTC** · 935 liens controles.
 
 ⚠️ **Ce tour a regarde 370 pages sur 1718 — environ 22 %.**
 
