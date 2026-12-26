@@ -1,12 +1,12 @@
 {
-  "verifie_le": "2026-12-26 05:57 UTC",
-  "liens_controles": 1629,
+  "verifie_le": "2026-12-26 14:55 UTC",
+  "liens_controles": 993,
   "pages_vues": 370,
   "pages_connues": 1718,
   "morts": [],
   "bloques": [
     {
-      "site": "gohalaltravel.com",
+      "site": "voyageshalal.fr",
       "genre": "externe",
       "url": "https://unsplash.com",
       "detail": "code 401 — refuse les robots, pas forcement mort"
