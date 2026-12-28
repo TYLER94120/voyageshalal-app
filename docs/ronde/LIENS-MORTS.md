@@ -1,6 +1,6 @@
 # Les liens qui ne menent nulle part
 
-Releve du **2026-12-28 06:41 UTC** · 1108 liens controles.
+Releve du **2026-12-28 19:05 UTC** · 930 liens controles.
 
 ⚠️ **Ce tour a regarde 370 pages sur 1718 — environ 22 %.**
 
@@ -15,13 +15,52 @@ arrive sur une erreur au moment precis ou il faisait confiance au guide.
 | | Combien | Qui repare |
 |---|---|---|
 | 🔴 liens **internes** morts | **0** | nous, c'est notre faute |
-| 🟠 liens externes morts | 0 | nous, en retirant le lien |
-| ⚪ bloques aux robots | 1 | personne — a ne PAS retirer |
+| 🟠 liens externes morts | 20 | nous, en retirant le lien |
+| ⚪ bloques aux robots | 2 | personne — a ne PAS retirer |
 
 ⚠️ **Un lien ⚪ n'est pas mort.** Beaucoup de sites repondent 403 a un
 robot tout en marchant parfaitement dans un navigateur. Les retirer
 serait pire que le probleme qu'on corrige.
 
-## Rien a signaler
+## 🟠 Liens externes morts — 20
 
-Tous les liens controles menent quelque part.
+- `https://www.halalbooking.com/search?query=Agra` — code 404  
+  *(sur gohalaltravel.com)*
+- `https://www.halalbooking.com/search?query=Al-Quds%20(J%C3%A9rusalem)` — code 404  
+  *(sur gohalaltravel.com)*
+- `https://www.halalbooking.com/search?query=Anvers` — code 404  
+  *(sur gohalaltravel.com)*
+- `https://www.halalbooking.com/search?query=Atlanta` — code 404  
+  *(sur gohalaltravel.com)*
+- `https://www.halalbooking.com/search?query=Bangalore` — code 404  
+  *(sur gohalaltravel.com)*
+- `https://www.halalbooking.com/search?query=Auckland` — code 404  
+  *(sur gohalaltravel.com)*
+- `https://www.halalbooking.com/search?query=%C3%89dimbourg` — code 404  
+  *(sur gohalaltravel.com)*
+- `https://www.halalbooking.com/search?query=Ath%C3%A8nes` — code 404  
+  *(sur gohalaltravel.com)*
+- `https://www.halalbooking.com/search?query=Astana` — code 404  
+  *(sur gohalaltravel.com)*
+- `https://www.halalbooking.com/search?query=Bandar%20Seri%20Begawan` — code 404  
+  *(sur gohalaltravel.com)*
+- `https://www.halalbooking.com/search?query=B%C3%A9ni%20Mellal` — code 404  
+  *(sur gohalaltravel.com)*
+- `https://www.halalbooking.com/search?query=Brisbane` — code 404  
+  *(sur gohalaltravel.com)*
+- `https://www.halalbooking.com/search?query=Bandung` — code 404  
+  *(sur gohalaltravel.com)*
+- `https://www.halalbooking.com/search?query=Birmingham` — code 404  
+  *(sur gohalaltravel.com)*
+- `https://www.halalbooking.com/search?query=Buenos%20Aires` — code 404  
+  *(sur gohalaltravel.com)*
+- `https://www.halalbooking.com/search?query=Budapest` — code 404  
+  *(sur gohalaltravel.com)*
+- `https://www.halalbooking.com/search?query=Cannes` — code 404  
+  *(sur gohalaltravel.com)*
+- `https://www.halalbooking.com/search?query=Charm%20el-Cheikh` — code 404  
+  *(sur gohalaltravel.com)*
+- `https://www.halalbooking.com/search?query=Boston` — code 404  
+  *(sur gohalaltravel.com)*
+- `https://www.halalbooking.com/search?query=Busan` — code 404  
+  *(sur gohalaltravel.com)*
