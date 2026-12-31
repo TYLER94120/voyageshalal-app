@@ -1,6 +1,6 @@
 # Les liens qui ne menent nulle part
 
-Releve du **2026-12-30 22:07 UTC** · 927 liens controles.
+Releve du **2026-12-31 06:26 UTC** · 1401 liens controles.
 
 ⚠️ **Ce tour a regarde 370 pages sur 1718 — environ 22 %.**
 
@@ -15,13 +15,30 @@ arrive sur une erreur au moment precis ou il faisait confiance au guide.
 | | Combien | Qui repare |
 |---|---|---|
 | 🔴 liens **internes** morts | **0** | nous, c'est notre faute |
-| 🟠 liens externes morts | 0 | nous, en retirant le lien |
+| 🟠 liens externes morts | 9 | nous, en retirant le lien |
 | ⚪ bloques aux robots | 1 | personne — a ne PAS retirer |
 
 ⚠️ **Un lien ⚪ n'est pas mort.** Beaucoup de sites repondent 403 a un
 robot tout en marchant parfaitement dans un navigateur. Les retirer
 serait pire que le probleme qu'on corrige.
 
-## Rien a signaler
+## 🟠 Liens externes morts — 9
 
-Tous les liens controles menent quelque part.
+- `https://www.halalbooking.com/search?query=Accra` — code 404  
+  *(sur voyageshalal.fr)*
+- `https://www.halalbooking.com/search?query=Agadir` — code 404  
+  *(sur voyageshalal.fr)*
+- `https://www.halalbooking.com/search?query=Alger` — code 404  
+  *(sur voyageshalal.fr)*
+- `https://www.halalbooking.com/search?query=Alexandrie` — code 404  
+  *(sur voyageshalal.fr)*
+- `https://www.halalbooking.com/search?query=Almaty` — code 404  
+  *(sur voyageshalal.fr)*
+- `https://www.halalbooking.com/search?query=Addis-Abeba` — code 404  
+  *(sur voyageshalal.fr)*
+- `https://www.halalbooking.com/search?query=Abu%20Dhabi` — code 404  
+  *(sur voyageshalal.fr)*
+- `https://www.halalbooking.com/search?query=Amsterdam` — code 404  
+  *(sur voyageshalal.fr)*
+- `https://www.halalbooking.com/search?query=Amman` — code 404  
+  *(sur voyageshalal.fr)*
